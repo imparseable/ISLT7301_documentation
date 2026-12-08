@@ -1,0 +1,20 @@
+Quick Setup Guide: Enabling 2-Step Verification (2SV)
+
+Ignoring the prompts to set up two-step verification on Google Cloud is the digital equivalent of leaving your unbacked-up research on a library table while the janitorial staff actively threatens to recycle unattended papers. 
+Google is strictly enforcing mandatory two-factor authentication, meaning if you keep clicking "remind me later," your next reminder may simply be an unyielding login screen barring you from your own work environment.
+Imagine explaining to your professor or peers that months of data vanished into the ether because you couldn't spare thirty seconds to link an authenticator app, 
+only to finally fight your way back in and discover your VM was shut down and your unsaved run was lost forever! And yes, that's exactly what happened to me this semester.
+
+Do your future scholarly self a favor and configure that second layer of security now, before Google's automated bouncer decides you're not on the list and leaves you weeping outside the club with all work trapped inside.
+
+Quick Setup Guide: Enabling 2-Step Verification (2SV)
+
+Google Cloud uses the security settings tied to your underlying Google Account. Follow the official Google Account 2-Step Verification Guide or complete these four steps: 
+
+1.	Open your security settings. Go to your Google Account Security page and make sure you are signed in with the account you use for Google Cloud. 
+2.	Locate 2-Step Verification. Under the "How you sign in to Google" section, select 2-Step Verification and click Get started. 
+3.	Choose your second step. Follow the prompts to add an authentication factor:
+•	Authenticator App (Recommended): Pair an app like Google Authenticator or Authy by scanning the on-screen QR code.
+•	Google Prompts: Receive a quick tap-to-approve notification on your signed-in smartphone.
+•	Passkey or Security Key: Use your device's fingerprint/PIN or a physical USB security key. 
+4.	Save backup codes. Download or print a set of one-time Backup codes and store them somewhere safe. If you lose your phone, these will prevent you from getting locked out of your research.  
